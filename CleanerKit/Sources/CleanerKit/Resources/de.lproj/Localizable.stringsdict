@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>access.count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Eintrag konnte nicht gelesen werden</string>
+			<key>other</key>
+			<string>%d Einträge konnten nicht gelesen werden</string>
+		</dict>
+	</dict>
+	<key>browser.count.cookies</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Cookie</string>
+			<key>other</key>
+			<string>%d Cookies</string>
+		</dict>
+	</dict>
+	<key>browser.count.passwords</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Passwort</string>
+			<key>other</key>
+			<string>%d Passwörter</string>
+		</dict>
+	</dict>
+	<key>browser.count.profiles</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Profil durchsucht</string>
+			<key>other</key>
+			<string>%d Profile durchsucht</string>
+		</dict>
+	</dict>
+	<key>cache.temp.active.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ — %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%2$d Objekt in Benutzung wurde übersprungen</string>
+			<key>other</key>
+			<string>%2$d Objekte in Benutzung wurden übersprungen</string>
+		</dict>
+	</dict>
+	<key>cache.temp.stale.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ — %3$#@count@, seit %2$@ unberührt</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%3$d Objekt</string>
+			<key>other</key>
+			<string>%3$d Objekte</string>
+		</dict>
+	</dict>
+	<key>docker.volume.orphans.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d anonymes Volume, das kein Container nutzt</string>
+			<key>other</key>
+			<string>%d anonyme Volumes, die kein Container nutzt</string>
+		</dict>
+	</dict>
+	<key>error.memory.sysctl_size</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Ein Systemwert kam in unerwarteter Größe zurück: %1$@ (%2$#@count@, erwartet %3$d)</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%2$d Byte</string>
+			<key>other</key>
+			<string>%2$d Byte</string>
+		</dict>
+	</dict>
+	<key>junk.downloads.remainder.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d weitere Datei erfüllt dieses Kriterium</string>
+			<key>other</key>
+			<string>%d weitere Dateien erfüllen dieses Kriterium</string>
+		</dict>
+	</dict>
+	<key>measurement.external_links.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Datei ist auch von außerhalb des Scans verlinkt</string>
+			<key>other</key>
+			<string>%d Dateien sind auch von außerhalb des Scans verlinkt</string>
+		</dict>
+	</dict>
+	<key>measurement.shared_clones.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Datei teilt ihre Daten mit Kopien außerhalb des Scans</string>
+			<key>other</key>
+			<string>%d Dateien teilen ihre Daten mit Kopien außerhalb des Scans</string>
+		</dict>
+	</dict>
+	<key>measurement.shared_rows.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Datei hier wird auch von einer anderen Zeile gehalten</string>
+			<key>other</key>
+			<string>%d Dateien hier werden auch von einer anderen Zeile gehalten</string>
+		</dict>
+	</dict>
+	<key>memory.unmeasured.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@ Die Liste unten zeigt nur die Prozesse, die Sie beenden können.</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>Bei %d Prozess ließ sich die Speichernutzung nicht lesen.</string>
+			<key>other</key>
+			<string>Bei %d Prozessen ließ sich die Speichernutzung nicht lesen.</string>
+		</dict>
+	</dict>
+	<key>plan.estimate.unknown</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Objekt ließ sich nicht messen; die Summe ist um dessen Inhalt zu niedrig.</string>
+			<key>other</key>
+			<string>%d Objekte ließen sich nicht messen; die Summe ist um deren Inhalt zu niedrig.</string>
+		</dict>
+	</dict>
+	<key>plan.path_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Pfad</string>
+			<key>other</key>
+			<string>%d Pfade</string>
+		</dict>
+	</dict>
+	<key>result.more_paths</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>und %d weiterer Pfad</string>
+			<key>other</key>
+			<string>und %d weitere Pfade</string>
+		</dict>
+	</dict>
+	<key>security.behaviour.suspicious</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Merkmal trifft hier zu, deshalb wirkt diese Zeile verdächtig. Das ist keine Diagnose: zu sagen, was etwas ist, braucht eine Signaturdatenbank.</string>
+			<key>other</key>
+			<string>%d Merkmale treffen hier zusammen, deshalb wirkt diese Zeile verdächtig. Das ist keine Diagnose: zu sagen, was etwas ist, braucht eine Signaturdatenbank.</string>
+		</dict>
+	</dict>
+	<key>security.glance.caption</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Zeile mit Begründung markiert</string>
+			<key>other</key>
+			<string>%d Zeilen mit Begründung markiert</string>
+		</dict>
+	</dict>
+	<key>security.note.behaviour.warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>Alles, was von selbst startet, wird nach Tatsachen bewertet, die bei echten Infektionen zusammen auftreten: unsigniert, an einem beschreibbaren Ort, ein Skript, verborgene Argumente, eine Netzwerkadresse in der Befehlszeile, kürzlich aufgetaucht, keine App erklärt es, ein versteckter Ordner. Treffen mindestens %d davon zusammen, sagt die Zeile „verdächtig“ und nennt welche. Keines ist für sich ein Befund – ein selbst geschriebenes Skript erfüllt mehrere – und keines sagt, was etwas ist.</string>
+			<key>other</key>
+			<string>Alles, was von selbst startet, wird nach Tatsachen bewertet, die bei echten Infektionen zusammen auftreten: unsigniert, an einem beschreibbaren Ort, ein Skript, verborgene Argumente, eine Netzwerkadresse in der Befehlszeile, kürzlich aufgetaucht, keine App erklärt es, ein versteckter Ordner. Treffen mindestens %d davon zusammen, sagt die Zeile „verdächtig“ und nennt welche. Keines ist für sich ein Befund – ein selbst geschriebenes Skript erfüllt mehrere – und keines sagt, was etwas ist.</string>
+		</dict>
+	</dict>
+	<key>startup.glance.caption</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d davon lässt sich hier schalten</string>
+			<key>other</key>
+			<string>%d davon lassen sich hier schalten</string>
+		</dict>
+	</dict>
+	<key>ui.item_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Objekt</string>
+			<key>other</key>
+			<string>%d Objekte</string>
+		</dict>
+	</dict>
+	<key>ui.item_count.so_far</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@ bisher</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Objekt</string>
+			<key>other</key>
+			<string>%d Objekte</string>
+		</dict>
+	</dict>
+	<key>ui.items_and_bytes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ · %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%2$d Objekt</string>
+			<key>other</key>
+			<string>%2$d Objekte</string>
+		</dict>
+	</dict>
+	<key>ui.selected_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$d von %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%2$d Objekt ausgewählt</string>
+			<key>other</key>
+			<string>%2$d Objekten ausgewählt</string>
+		</dict>
+	</dict>
+	<key>ui.unreadable_roots</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Ordner konnte nicht gelesen werden; die Schätzungen können zu niedrig sein.</string>
+			<key>other</key>
+			<string>%d Ordner konnten nicht gelesen werden; die Schätzungen können zu niedrig sein.</string>
+		</dict>
+	</dict>
+	<key>map.files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Datei gemessen</string>
+			<key>other</key>
+			<string>%d Dateien gemessen</string>
+		</dict>
+	</dict>
+	<key>map.counted_once</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Datei teilt ihre Bytes mit einem zweiten Namen oder einem Klon und wurde einmal gezählt</string>
+			<key>other</key>
+			<string>%d Dateien teilen ihre Bytes mit einem zweiten Namen oder einem Klon und wurden einmal gezählt</string>
+		</dict>
+	</dict>
+	<key>map.dataless</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Datei hält ihre Daten in iCloud: Sie belegt hier nichts und steht in keiner Fläche</string>
+			<key>other</key>
+			<string>%d Dateien halten ihre Daten in iCloud: Sie belegen hier nichts und stehen in keiner Fläche</string>
+		</dict>
+	</dict>
+	<key>map.kind.rest</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d kleines Objekt</string>
+			<key>other</key>
+			<string>%d kleine Objekte</string>
+		</dict>
+	</dict>
+	<key>map.kind.rest.detail</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d kleines Objekt dieser Ebene ist zu einer Fläche zusammengefasst</string>
+			<key>other</key>
+			<string>%d kleine Objekte dieser Ebene sind zu einer Fläche zusammengefasst</string>
+		</dict>
+	</dict>
+	<key>network.detail.connection_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Verbindung</string>
+			<key>other</key>
+			<string>%d Verbindungen</string>
+		</dict>
+	</dict>
+	<key>docker.memory.containers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d Container läuft</string>
+			<key>other</key>
+			<string>%d Container laufen</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

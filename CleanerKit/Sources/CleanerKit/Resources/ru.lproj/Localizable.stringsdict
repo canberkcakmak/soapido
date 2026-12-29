@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>access.count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Не удалось прочитать %d записи</string>
+			<key>many</key>
+			<string>Не удалось прочитать %d записей</string>
+			<key>one</key>
+			<string>Не удалось прочитать %d запись</string>
+			<key>other</key>
+			<string>Не удалось прочитать %d записи</string>
+		</dict>
+	</dict>
+	<key>browser.count.cookies</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d файла cookie</string>
+			<key>many</key>
+			<string>%d файлов cookie</string>
+			<key>one</key>
+			<string>%d файл cookie</string>
+			<key>other</key>
+			<string>%d файла cookie</string>
+		</dict>
+	</dict>
+	<key>browser.count.passwords</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d пароля</string>
+			<key>many</key>
+			<string>%d паролей</string>
+			<key>one</key>
+			<string>%d пароль</string>
+			<key>other</key>
+			<string>%d пароля</string>
+		</dict>
+	</dict>
+	<key>browser.count.profiles</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>просканировано %d профиля</string>
+			<key>many</key>
+			<string>просканировано %d профилей</string>
+			<key>one</key>
+			<string>просканирован %d профиль</string>
+			<key>other</key>
+			<string>просканировано %d профиля</string>
+		</dict>
+	</dict>
+	<key>cache.temp.active.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ — %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>пропущено %2$d используемых объекта</string>
+			<key>many</key>
+			<string>пропущено %2$d используемых объектов</string>
+			<key>one</key>
+			<string>пропущен %2$d используемый объект</string>
+			<key>other</key>
+			<string>пропущено %2$d используемых объекта</string>
+		</dict>
+	</dict>
+	<key>cache.temp.stale.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ — %3$#@count@ без обращений в течение %2$@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%3$d объекта</string>
+			<key>many</key>
+			<string>%3$d объектов</string>
+			<key>one</key>
+			<string>%3$d объект</string>
+			<key>other</key>
+			<string>%3$d объекта</string>
+		</dict>
+	</dict>
+	<key>docker.volume.orphans.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d анонимных тома, которые не использует ни один контейнер</string>
+			<key>many</key>
+			<string>%d анонимных томов, которые не использует ни один контейнер</string>
+			<key>one</key>
+			<string>%d анонимный том, который не использует ни один контейнер</string>
+			<key>other</key>
+			<string>%d анонимного тома, которые не использует ни один контейнер</string>
+		</dict>
+	</dict>
+	<key>error.memory.sysctl_size</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Системное значение вернулось неожиданного размера: %1$@ (%2$#@count@, ожидалось %3$d)</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%2$d байта</string>
+			<key>many</key>
+			<string>%2$d байт</string>
+			<key>one</key>
+			<string>%2$d байт</string>
+			<key>other</key>
+			<string>%2$d байта</string>
+		</dict>
+	</dict>
+	<key>junk.downloads.remainder.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Этому критерию соответствует ещё %d файла</string>
+			<key>many</key>
+			<string>Этому критерию соответствует ещё %d файлов</string>
+			<key>one</key>
+			<string>Этому критерию соответствует ещё %d файл</string>
+			<key>other</key>
+			<string>Этому критерию соответствует ещё %d файла</string>
+		</dict>
+	</dict>
+	<key>measurement.external_links.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>На %d файла есть ссылки и за пределами сканирования</string>
+			<key>many</key>
+			<string>На %d файлов есть ссылки и за пределами сканирования</string>
+			<key>one</key>
+			<string>На %d файл есть ссылки и за пределами сканирования</string>
+			<key>other</key>
+			<string>На %d файла есть ссылки и за пределами сканирования</string>
+		</dict>
+	</dict>
+	<key>measurement.shared_clones.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d файла делят свои данные с копиями за пределами сканирования</string>
+			<key>many</key>
+			<string>%d файлов делят свои данные с копиями за пределами сканирования</string>
+			<key>one</key>
+			<string>%d файл делит свои данные с копиями за пределами сканирования</string>
+			<key>other</key>
+			<string>%d файла делят свои данные с копиями за пределами сканирования</string>
+		</dict>
+	</dict>
+	<key>measurement.shared_rows.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d файла здесь удерживает и другая строка</string>
+			<key>many</key>
+			<string>%d файлов здесь удерживает и другая строка</string>
+			<key>one</key>
+			<string>%d файл здесь удерживает и другая строка</string>
+			<key>other</key>
+			<string>%d файла здесь удерживает и другая строка</string>
+		</dict>
+	</dict>
+	<key>memory.unmeasured.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@ В списке ниже показаны только те, которые вы можете завершить.</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Использование памяти не удалось прочитать для %d процессов.</string>
+			<key>many</key>
+			<string>Использование памяти не удалось прочитать для %d процессов.</string>
+			<key>one</key>
+			<string>Использование памяти не удалось прочитать для %d процесса.</string>
+			<key>other</key>
+			<string>Использование памяти не удалось прочитать для %d процесса.</string>
+		</dict>
+	</dict>
+	<key>plan.estimate.unknown</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Не удалось измерить %d объекта; итог занижен ровно на то, что в них лежит.</string>
+			<key>many</key>
+			<string>Не удалось измерить %d объектов; итог занижен ровно на то, что в них лежит.</string>
+			<key>one</key>
+			<string>Не удалось измерить %d объект; итог занижен ровно на то, что в нём лежит.</string>
+			<key>other</key>
+			<string>Не удалось измерить %d объекта; итог занижен ровно на то, что в них лежит.</string>
+		</dict>
+	</dict>
+	<key>plan.path_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d пути</string>
+			<key>many</key>
+			<string>%d путей</string>
+			<key>one</key>
+			<string>%d путь</string>
+			<key>other</key>
+			<string>%d пути</string>
+		</dict>
+	</dict>
+	<key>result.more_paths</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>и ещё %d пути</string>
+			<key>many</key>
+			<string>и ещё %d путей</string>
+			<key>one</key>
+			<string>и ещё %d путь</string>
+			<key>other</key>
+			<string>и ещё %d пути</string>
+		</dict>
+	</dict>
+	<key>security.behaviour.suspicious</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Здесь сходятся %d признака, поэтому строка выглядит подозрительно. Это не диагноз: чтобы сказать, чем нечто является, нужна база сигнатур.</string>
+			<key>many</key>
+			<string>Здесь сходятся %d признаков, поэтому строка выглядит подозрительно. Это не диагноз: чтобы сказать, чем нечто является, нужна база сигнатур.</string>
+			<key>one</key>
+			<string>Здесь сходится %d признак, поэтому строка выглядит подозрительно. Это не диагноз: чтобы сказать, чем нечто является, нужна база сигнатур.</string>
+			<key>other</key>
+			<string>Здесь сходятся %d признака, поэтому строка выглядит подозрительно. Это не диагноз: чтобы сказать, чем нечто является, нужна база сигнатур.</string>
+		</dict>
+	</dict>
+	<key>security.glance.caption</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d строки отмечены, с основаниями</string>
+			<key>many</key>
+			<string>%d строк отмечено, с основаниями</string>
+			<key>one</key>
+			<string>%d строка отмечена, с основаниями</string>
+			<key>other</key>
+			<string>%d строки отмечено, с основаниями</string>
+		</dict>
+	</dict>
+	<key>security.note.behaviour.warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Всё, что запускается само, оценивается по фактам, которые в настоящих заражениях ходят вместе: без подписи, в месте, доступном на запись, скрипт, скрытые аргументы, сетевой адрес в командной строке, недавнее появление, ни одно приложение его не объясняет, скрытая папка. Когда сходятся хотя бы %d, строка говорит «подозрительно» и перечисляет, какие именно. Ни один из них сам по себе не находка — ваш собственный скрипт отвечает сразу нескольким — и ни один не говорит, чем нечто является.</string>
+			<key>many</key>
+			<string>Всё, что запускается само, оценивается по фактам, которые в настоящих заражениях ходят вместе: без подписи, в месте, доступном на запись, скрипт, скрытые аргументы, сетевой адрес в командной строке, недавнее появление, ни одно приложение его не объясняет, скрытая папка. Когда сходятся хотя бы %d, строка говорит «подозрительно» и перечисляет, какие именно. Ни один из них сам по себе не находка — ваш собственный скрипт отвечает сразу нескольким — и ни один не говорит, чем нечто является.</string>
+			<key>one</key>
+			<string>Всё, что запускается само, оценивается по фактам, которые в настоящих заражениях ходят вместе: без подписи, в месте, доступном на запись, скрипт, скрытые аргументы, сетевой адрес в командной строке, недавнее появление, ни одно приложение его не объясняет, скрытая папка. Когда сходятся хотя бы %d, строка говорит «подозрительно» и перечисляет, какие именно. Ни один из них сам по себе не находка — ваш собственный скрипт отвечает сразу нескольким — и ни один не говорит, чем нечто является.</string>
+			<key>other</key>
+			<string>Всё, что запускается само, оценивается по фактам, которые в настоящих заражениях ходят вместе: без подписи, в месте, доступном на запись, скрипт, скрытые аргументы, сетевой адрес в командной строке, недавнее появление, ни одно приложение его не объясняет, скрытая папка. Когда сходятся хотя бы %d, строка говорит «подозрительно» и перечисляет, какие именно. Ни один из них сам по себе не находка — ваш собственный скрипт отвечает сразу нескольким — и ни один не говорит, чем нечто является.</string>
+		</dict>
+	</dict>
+	<key>startup.glance.caption</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d из них можно переключить здесь</string>
+			<key>many</key>
+			<string>%d из них можно переключить здесь</string>
+			<key>one</key>
+			<string>%d из них можно переключить здесь</string>
+			<key>other</key>
+			<string>%d из них можно переключить здесь</string>
+		</dict>
+	</dict>
+	<key>ui.item_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d объекта</string>
+			<key>many</key>
+			<string>%d объектов</string>
+			<key>one</key>
+			<string>%d объект</string>
+			<key>other</key>
+			<string>%d объекта</string>
+		</dict>
+	</dict>
+	<key>ui.item_count.so_far</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>пока %#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d объект</string>
+			<key>few</key>
+			<string>%d объекта</string>
+			<key>many</key>
+			<string>%d объектов</string>
+			<key>other</key>
+			<string>%d объекта</string>
+		</dict>
+	</dict>
+	<key>ui.items_and_bytes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ · %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%2$d объекта</string>
+			<key>many</key>
+			<string>%2$d объектов</string>
+			<key>one</key>
+			<string>%2$d объект</string>
+			<key>other</key>
+			<string>%2$d объекта</string>
+		</dict>
+	</dict>
+	<key>ui.selected_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>Выбрано %1$d из %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%2$d объектов</string>
+			<key>many</key>
+			<string>%2$d объектов</string>
+			<key>one</key>
+			<string>%2$d объекта</string>
+			<key>other</key>
+			<string>%2$d объекта</string>
+		</dict>
+	</dict>
+	<key>ui.unreadable_roots</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>Не удалось прочитать %d папки; оценки могут быть занижены.</string>
+			<key>many</key>
+			<string>Не удалось прочитать %d папок; оценки могут быть занижены.</string>
+			<key>one</key>
+			<string>Не удалось прочитать %d папку; оценки могут быть занижены.</string>
+			<key>other</key>
+			<string>Не удалось прочитать %d папки; оценки могут быть занижены.</string>
+		</dict>
+	</dict>
+	<key>map.files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>измерен %d файл</string>
+			<key>few</key>
+			<string>измерено %d файла</string>
+			<key>many</key>
+			<string>измерено %d файлов</string>
+			<key>other</key>
+			<string>измерено %d файла</string>
+		</dict>
+	</dict>
+	<key>map.counted_once</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d файл делит свои байты со вторым именем или клоном и посчитан один раз</string>
+			<key>few</key>
+			<string>%d файла делят свои байты со вторым именем или клоном и посчитаны один раз</string>
+			<key>many</key>
+			<string>%d файлов делят свои байты со вторым именем или клоном и посчитаны один раз</string>
+			<key>other</key>
+			<string>%d файла делят свои байты со вторым именем или клоном и посчитаны один раз</string>
+		</dict>
+	</dict>
+	<key>map.dataless</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d файл хранит данные в iCloud: здесь он ничего не занимает и не показан</string>
+			<key>few</key>
+			<string>%d файла хранят данные в iCloud: здесь они ничего не занимают и не показаны</string>
+			<key>many</key>
+			<string>%d файлов хранят данные в iCloud: здесь они ничего не занимают и не показаны</string>
+			<key>other</key>
+			<string>%d файла хранят данные в iCloud: здесь они ничего не занимают и не показаны</string>
+		</dict>
+	</dict>
+	<key>map.kind.rest</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d мелкий объект</string>
+			<key>few</key>
+			<string>%d мелких объекта</string>
+			<key>many</key>
+			<string>%d мелких объектов</string>
+			<key>other</key>
+			<string>%d мелких объекта</string>
+		</dict>
+	</dict>
+	<key>map.kind.rest.detail</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d мелкий объект этого уровня собран в один участок</string>
+			<key>few</key>
+			<string>%d мелких объекта этого уровня собраны в один участок</string>
+			<key>many</key>
+			<string>%d мелких объектов этого уровня собраны в один участок</string>
+			<key>other</key>
+			<string>%d мелких объекта этого уровня собраны в один участок</string>
+		</dict>
+	</dict>
+	<key>network.detail.connection_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d соединение</string>
+			<key>few</key>
+			<string>%d соединения</string>
+			<key>many</key>
+			<string>%d соединений</string>
+			<key>other</key>
+			<string>%d соединения</string>
+		</dict>
+	</dict>
+	<key>docker.memory.containers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>one</key>
+			<string>%d контейнер работает</string>
+			<key>few</key>
+			<string>%d контейнера работают</string>
+			<key>many</key>
+			<string>%d контейнеров работают</string>
+			<key>other</key>
+			<string>%d контейнера работают</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

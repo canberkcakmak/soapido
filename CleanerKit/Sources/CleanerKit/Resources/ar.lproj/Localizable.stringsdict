@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>access.count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>تعذّرت قراءة %d مدخلات</string>
+			<key>many</key>
+			<string>تعذّرت قراءة %d مدخلًا</string>
+			<key>one</key>
+			<string>تعذّرت قراءة مدخل واحد</string>
+			<key>other</key>
+			<string>تعذّرت قراءة %d مدخل</string>
+			<key>two</key>
+			<string>تعذّرت قراءة مدخلين</string>
+			<key>zero</key>
+			<string>لم تتعذّر قراءة أي مدخل</string>
+		</dict>
+	</dict>
+	<key>browser.count.cookies</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d ملفات تعريف ارتباط</string>
+			<key>many</key>
+			<string>%d ملف تعريف ارتباط</string>
+			<key>one</key>
+			<string>ملف تعريف ارتباط واحد</string>
+			<key>other</key>
+			<string>%d ملف تعريف ارتباط</string>
+			<key>two</key>
+			<string>ملفا تعريف ارتباط</string>
+			<key>zero</key>
+			<string>لا ملفات تعريف ارتباط</string>
+		</dict>
+	</dict>
+	<key>browser.count.passwords</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d كلمات مرور</string>
+			<key>many</key>
+			<string>%d كلمة مرور</string>
+			<key>one</key>
+			<string>كلمة مرور واحدة</string>
+			<key>other</key>
+			<string>%d كلمة مرور</string>
+			<key>two</key>
+			<string>كلمتا مرور</string>
+			<key>zero</key>
+			<string>لا كلمات مرور</string>
+		</dict>
+	</dict>
+	<key>browser.count.profiles</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>فُحصت %d ملفات شخصية</string>
+			<key>many</key>
+			<string>فُحص %d ملفًا شخصيًا</string>
+			<key>one</key>
+			<string>فُحص ملف شخصي واحد</string>
+			<key>other</key>
+			<string>فُحص %d ملف شخصي</string>
+			<key>two</key>
+			<string>فُحص ملفان شخصيان</string>
+			<key>zero</key>
+			<string>لم يُفحص أي ملف شخصي</string>
+		</dict>
+	</dict>
+	<key>cache.temp.active.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ — %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>تم تخطّي %2$d عناصر قيد الاستخدام</string>
+			<key>many</key>
+			<string>تم تخطّي %2$d عنصرًا قيد الاستخدام</string>
+			<key>one</key>
+			<string>تم تخطّي عنصر واحد قيد الاستخدام</string>
+			<key>other</key>
+			<string>تم تخطّي %2$d عنصر قيد الاستخدام</string>
+			<key>two</key>
+			<string>تم تخطّي عنصرين قيد الاستخدام</string>
+			<key>zero</key>
+			<string>لم يُتخطَّ أي عنصر قيد الاستخدام</string>
+		</dict>
+	</dict>
+	<key>cache.temp.stale.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ — %3$#@count@ منذ %2$@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%3$d عناصر لم تُمسّ</string>
+			<key>many</key>
+			<string>%3$d عنصرًا لم تُمسّ</string>
+			<key>one</key>
+			<string>عنصر واحد لم يُمسّ</string>
+			<key>other</key>
+			<string>%3$d عنصر لم يُمسّ</string>
+			<key>two</key>
+			<string>عنصران لم يُمسّا</string>
+			<key>zero</key>
+			<string>لا عناصر لم تُمسّ</string>
+		</dict>
+	</dict>
+	<key>docker.volume.orphans.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d وحدات تخزين مجهولة لا تستخدمها أي حاوية</string>
+			<key>many</key>
+			<string>%d وحدة تخزين مجهولة لا تستخدمها أي حاوية</string>
+			<key>one</key>
+			<string>وحدة تخزين مجهولة واحدة لا تستخدمها أي حاوية</string>
+			<key>other</key>
+			<string>%d وحدة تخزين مجهولة لا تستخدمها أي حاوية</string>
+			<key>two</key>
+			<string>وحدتا تخزين مجهولتان لا تستخدمهما أي حاوية</string>
+			<key>zero</key>
+			<string>لا توجد وحدة تخزين مجهولة لا تستخدمها أي حاوية</string>
+		</dict>
+	</dict>
+	<key>error.memory.sysctl_size</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>عادت قيمة نظام بحجم غير متوقع: %1$@ (%2$#@count@، المتوقع %3$d)</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%2$d بايتات</string>
+			<key>many</key>
+			<string>%2$d بايتًا</string>
+			<key>one</key>
+			<string>%2$d بايت</string>
+			<key>other</key>
+			<string>%2$d بايت</string>
+			<key>two</key>
+			<string>%2$d بايت</string>
+			<key>zero</key>
+			<string>%2$d بايت</string>
+		</dict>
+	</dict>
+	<key>junk.downloads.remainder.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d ملفات أخرى تطابق هذا المعيار</string>
+			<key>many</key>
+			<string>%d ملفًا آخر يطابق هذا المعيار</string>
+			<key>one</key>
+			<string>ملف واحد آخر يطابق هذا المعيار</string>
+			<key>other</key>
+			<string>%d ملف آخر يطابق هذا المعيار</string>
+			<key>two</key>
+			<string>ملفان آخران يطابقان هذا المعيار</string>
+			<key>zero</key>
+			<string>لا ملفات أخرى تطابق هذا المعيار</string>
+		</dict>
+	</dict>
+	<key>measurement.external_links.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d ملفات مرتبطة أيضًا من خارج نطاق الفحص</string>
+			<key>many</key>
+			<string>%d ملفًا مرتبطًا أيضًا من خارج نطاق الفحص</string>
+			<key>one</key>
+			<string>ملف واحد مرتبط أيضًا من خارج نطاق الفحص</string>
+			<key>other</key>
+			<string>%d ملف مرتبط أيضًا من خارج نطاق الفحص</string>
+			<key>two</key>
+			<string>ملفان مرتبطان أيضًا من خارج نطاق الفحص</string>
+			<key>zero</key>
+			<string>لا ملفات مرتبطة أيضًا من خارج نطاق الفحص</string>
+		</dict>
+	</dict>
+	<key>measurement.shared_clones.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d ملفات تشارك بياناتها مع نسخ خارج نطاق الفحص</string>
+			<key>many</key>
+			<string>%d ملفًا يشارك بياناته مع نسخ خارج نطاق الفحص</string>
+			<key>one</key>
+			<string>ملف واحد يشارك بياناته مع نسخ خارج نطاق الفحص</string>
+			<key>other</key>
+			<string>%d ملف يشارك بياناته مع نسخ خارج نطاق الفحص</string>
+			<key>two</key>
+			<string>ملفان يشاركان بياناتهما مع نسخ خارج نطاق الفحص</string>
+			<key>zero</key>
+			<string>لا ملفات تشارك بياناتها مع نسخ خارج نطاق الفحص</string>
+		</dict>
+	</dict>
+	<key>measurement.shared_rows.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d ملفات هنا تحتفظ بها صفوف أخرى أيضًا</string>
+			<key>many</key>
+			<string>%d ملفًا هنا يحتفظ به صف آخر أيضًا</string>
+			<key>one</key>
+			<string>ملف واحد هنا يحتفظ به صف آخر أيضًا</string>
+			<key>other</key>
+			<string>%d ملف هنا يحتفظ به صف آخر أيضًا</string>
+			<key>two</key>
+			<string>ملفان هنا يحتفظ بهما صف آخر أيضًا</string>
+			<key>zero</key>
+			<string>لا ملفات هنا يحتفظ بها صف آخر</string>
+		</dict>
+	</dict>
+	<key>memory.unmeasured.title</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@ والقائمة أدناه لا تعرض سوى ما يمكنك إنهاؤه.</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>تعذّرت قراءة استخدام الذاكرة لـ %d عمليات.</string>
+			<key>many</key>
+			<string>تعذّرت قراءة استخدام الذاكرة لـ %d عمليةً.</string>
+			<key>one</key>
+			<string>تعذّرت قراءة استخدام الذاكرة لعملية واحدة.</string>
+			<key>other</key>
+			<string>تعذّرت قراءة استخدام الذاكرة لـ %d عملية.</string>
+			<key>two</key>
+			<string>تعذّرت قراءة استخدام الذاكرة لعمليتين.</string>
+			<key>zero</key>
+			<string>لم تتعذّر قراءة استخدام الذاكرة لأي عملية.</string>
+		</dict>
+	</dict>
+	<key>plan.estimate.unknown</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>تعذّر قياس %d عناصر؛ والمجموع ناقص بمقدار ما تحتويه.</string>
+			<key>many</key>
+			<string>تعذّر قياس %d عنصرًا؛ والمجموع ناقص بمقدار ما تحتويه.</string>
+			<key>one</key>
+			<string>تعذّر قياس عنصر واحد؛ والمجموع ناقص بمقدار ما يحتويه.</string>
+			<key>other</key>
+			<string>تعذّر قياس %d عنصر؛ والمجموع ناقص بمقدار ما تحتويه.</string>
+			<key>two</key>
+			<string>تعذّر قياس عنصرين؛ والمجموع ناقص بمقدار ما يحتويانه.</string>
+			<key>zero</key>
+			<string>لم يتعذّر قياس أي عنصر.</string>
+		</dict>
+	</dict>
+	<key>plan.path_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d مسارات</string>
+			<key>many</key>
+			<string>%d مسارًا</string>
+			<key>one</key>
+			<string>مسار واحد</string>
+			<key>other</key>
+			<string>%d مسار</string>
+			<key>two</key>
+			<string>مساران</string>
+			<key>zero</key>
+			<string>لا مسارات</string>
+		</dict>
+	</dict>
+	<key>result.more_paths</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>و%d مسارات أخرى</string>
+			<key>many</key>
+			<string>و%d مسارًا آخر</string>
+			<key>one</key>
+			<string>ومسار واحد آخر</string>
+			<key>other</key>
+			<string>و%d مسار آخر</string>
+			<key>two</key>
+			<string>ومساران آخران</string>
+			<key>zero</key>
+			<string>ولا مسارات أخرى</string>
+		</dict>
+	</dict>
+	<key>security.behaviour.suspicious</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>تجتمع هنا %d علامات، لذا يبدو هذا السطر مشبوهًا. ليس هذا تشخيصًا: تحديد ما يكونه الشيء يحتاج قاعدة تواقيع.</string>
+			<key>many</key>
+			<string>تجتمع هنا %d علامات، لذا يبدو هذا السطر مشبوهًا. ليس هذا تشخيصًا: تحديد ما يكونه الشيء يحتاج قاعدة تواقيع.</string>
+			<key>one</key>
+			<string>تجتمع هنا علامة واحدة، لذا يبدو هذا السطر مشبوهًا. ليس هذا تشخيصًا: تحديد ما يكونه الشيء يحتاج قاعدة تواقيع.</string>
+			<key>other</key>
+			<string>تجتمع هنا %d علامات، لذا يبدو هذا السطر مشبوهًا. ليس هذا تشخيصًا: تحديد ما يكونه الشيء يحتاج قاعدة تواقيع.</string>
+			<key>two</key>
+			<string>تجتمع هنا علامتان، لذا يبدو هذا السطر مشبوهًا. ليس هذا تشخيصًا: تحديد ما يكونه الشيء يحتاج قاعدة تواقيع.</string>
+			<key>zero</key>
+			<string>تجتمع هنا %d علامات، لذا يبدو هذا السطر مشبوهًا. ليس هذا تشخيصًا: تحديد ما يكونه الشيء يحتاج قاعدة تواقيع.</string>
+		</dict>
+	</dict>
+	<key>security.glance.caption</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d أسطر مُعلَّمة مع أسبابها</string>
+			<key>many</key>
+			<string>%d أسطر مُعلَّمة مع أسبابها</string>
+			<key>one</key>
+			<string>سطر واحد مُعلَّم مع أسبابه</string>
+			<key>other</key>
+			<string>%d أسطر مُعلَّمة مع أسبابها</string>
+			<key>two</key>
+			<string>سطران مُعلَّمان مع أسبابهما</string>
+			<key>zero</key>
+			<string>%d أسطر مُعلَّمة مع أسبابها</string>
+		</dict>
+	</dict>
+	<key>security.note.behaviour.warning</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>كل ما يبدأ من تلقاء نفسه يُقيَّم بحقائق تجتمع في الإصابات الحقيقية: غير موقَّع، في مكان قابل للكتابة، كونه نصًا برمجيًا، إخفاء وسائطه، حمل عنوان شبكة، وصوله حديثًا، عدم وجود تطبيق يفسّره، وجوده في مجلد مخفي. فإذا اجتمعت %d منها على الأقل قال السطر «مشبوه» وذكر أيّها. لا شيء منها وحده نتيجة — نص كتبته بنفسك يحقق عدة منها — ولا شيء منها يقول ما يكونه الشيء.</string>
+			<key>many</key>
+			<string>كل ما يبدأ من تلقاء نفسه يُقيَّم بحقائق تجتمع في الإصابات الحقيقية: غير موقَّع، في مكان قابل للكتابة، كونه نصًا برمجيًا، إخفاء وسائطه، حمل عنوان شبكة، وصوله حديثًا، عدم وجود تطبيق يفسّره، وجوده في مجلد مخفي. فإذا اجتمعت %d منها على الأقل قال السطر «مشبوه» وذكر أيّها. لا شيء منها وحده نتيجة — نص كتبته بنفسك يحقق عدة منها — ولا شيء منها يقول ما يكونه الشيء.</string>
+			<key>one</key>
+			<string>كل ما يبدأ من تلقاء نفسه يُقيَّم بحقائق تجتمع في الإصابات الحقيقية: غير موقَّع، في مكان قابل للكتابة، كونه نصًا برمجيًا، إخفاء وسائطه، حمل عنوان شبكة، وصوله حديثًا، عدم وجود تطبيق يفسّره، وجوده في مجلد مخفي. فإذا اجتمعت %d منها على الأقل قال السطر «مشبوه» وذكر أيّها. لا شيء منها وحده نتيجة — نص كتبته بنفسك يحقق عدة منها — ولا شيء منها يقول ما يكونه الشيء.</string>
+			<key>other</key>
+			<string>كل ما يبدأ من تلقاء نفسه يُقيَّم بحقائق تجتمع في الإصابات الحقيقية: غير موقَّع، في مكان قابل للكتابة، كونه نصًا برمجيًا، إخفاء وسائطه، حمل عنوان شبكة، وصوله حديثًا، عدم وجود تطبيق يفسّره، وجوده في مجلد مخفي. فإذا اجتمعت %d منها على الأقل قال السطر «مشبوه» وذكر أيّها. لا شيء منها وحده نتيجة — نص كتبته بنفسك يحقق عدة منها — ولا شيء منها يقول ما يكونه الشيء.</string>
+			<key>two</key>
+			<string>كل ما يبدأ من تلقاء نفسه يُقيَّم بحقائق تجتمع في الإصابات الحقيقية: غير موقَّع، في مكان قابل للكتابة، كونه نصًا برمجيًا، إخفاء وسائطه، حمل عنوان شبكة، وصوله حديثًا، عدم وجود تطبيق يفسّره، وجوده في مجلد مخفي. فإذا اجتمعت %d منها على الأقل قال السطر «مشبوه» وذكر أيّها. لا شيء منها وحده نتيجة — نص كتبته بنفسك يحقق عدة منها — ولا شيء منها يقول ما يكونه الشيء.</string>
+			<key>zero</key>
+			<string>كل ما يبدأ من تلقاء نفسه يُقيَّم بحقائق تجتمع في الإصابات الحقيقية: غير موقَّع، في مكان قابل للكتابة، كونه نصًا برمجيًا، إخفاء وسائطه، حمل عنوان شبكة، وصوله حديثًا، عدم وجود تطبيق يفسّره، وجوده في مجلد مخفي. فإذا اجتمعت %d منها على الأقل قال السطر «مشبوه» وذكر أيّها. لا شيء منها وحده نتيجة — نص كتبته بنفسك يحقق عدة منها — ولا شيء منها يقول ما يكونه الشيء.</string>
+		</dict>
+	</dict>
+	<key>startup.glance.caption</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d منها يمكن تبديلها هنا</string>
+			<key>many</key>
+			<string>%d منها يمكن تبديلها هنا</string>
+			<key>one</key>
+			<string>واحد منها يمكن تبديله هنا</string>
+			<key>other</key>
+			<string>%d منها يمكن تبديلها هنا</string>
+			<key>two</key>
+			<string>اثنان منها يمكن تبديلهما هنا</string>
+			<key>zero</key>
+			<string>لا شيء منها يمكن تبديله هنا</string>
+		</dict>
+	</dict>
+	<key>ui.item_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%d عناصر</string>
+			<key>many</key>
+			<string>%d عنصرًا</string>
+			<key>one</key>
+			<string>عنصر واحد</string>
+			<key>other</key>
+			<string>%d عنصر</string>
+			<key>two</key>
+			<string>عنصران</string>
+			<key>zero</key>
+			<string>لا عناصر</string>
+		</dict>
+	</dict>
+	<key>ui.item_count.so_far</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@ حتى الآن</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لا عناصر</string>
+			<key>one</key>
+			<string>عنصر واحد</string>
+			<key>two</key>
+			<string>عنصران</string>
+			<key>few</key>
+			<string>%d عناصر</string>
+			<key>many</key>
+			<string>%d عنصرًا</string>
+			<key>other</key>
+			<string>%d عنصر</string>
+		</dict>
+	</dict>
+	<key>ui.items_and_bytes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$@ · %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%2$d عناصر</string>
+			<key>many</key>
+			<string>%2$d عنصرًا</string>
+			<key>one</key>
+			<string>عنصر واحد</string>
+			<key>other</key>
+			<string>%2$d عنصر</string>
+			<key>two</key>
+			<string>عنصران</string>
+			<key>zero</key>
+			<string>لا عناصر</string>
+		</dict>
+	</dict>
+	<key>ui.selected_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$d من %2$#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>%2$d عناصر محددة</string>
+			<key>many</key>
+			<string>%2$d عنصرًا محددًا</string>
+			<key>one</key>
+			<string>عنصر واحد محدد</string>
+			<key>other</key>
+			<string>%2$d عنصر محدد</string>
+			<key>two</key>
+			<string>عنصرين محددين</string>
+			<key>zero</key>
+			<string>لا عناصر محددة</string>
+		</dict>
+	</dict>
+	<key>ui.unreadable_roots</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>few</key>
+			<string>تعذّرت قراءة %d مجلدات؛ وقد تكون التقديرات ناقصة.</string>
+			<key>many</key>
+			<string>تعذّرت قراءة %d مجلدًا؛ وقد تكون التقديرات ناقصة.</string>
+			<key>one</key>
+			<string>تعذّرت قراءة مجلد واحد؛ وقد تكون التقديرات ناقصة.</string>
+			<key>other</key>
+			<string>تعذّرت قراءة %d مجلد؛ وقد تكون التقديرات ناقصة.</string>
+			<key>two</key>
+			<string>تعذّرت قراءة مجلدين؛ وقد تكون التقديرات ناقصة.</string>
+			<key>zero</key>
+			<string>لم تتعذّر قراءة أي مجلد.</string>
+		</dict>
+	</dict>
+	<key>map.files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لم يُقَس أي ملف</string>
+			<key>one</key>
+			<string>تم قياس ملف واحد</string>
+			<key>two</key>
+			<string>تم قياس ملفين</string>
+			<key>few</key>
+			<string>تم قياس %d ملفات</string>
+			<key>many</key>
+			<string>تم قياس %d ملفًا</string>
+			<key>other</key>
+			<string>تم قياس %d ملف</string>
+		</dict>
+	</dict>
+	<key>map.counted_once</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لا ملفات تشترك في بايتاتها مع اسم ثانٍ أو نسخة مستنسخة</string>
+			<key>one</key>
+			<string>ملف واحد يشترك في بايتاته مع اسم ثانٍ أو نسخة مستنسخة وحُسب مرة واحدة</string>
+			<key>two</key>
+			<string>ملفان يشتركان في بايتاتهما مع اسم ثانٍ أو نسخة مستنسخة وحُسبا مرة واحدة</string>
+			<key>few</key>
+			<string>%d ملفات تشترك في بايتاتها مع اسم ثانٍ أو نسخة مستنسخة وحُسبت مرة واحدة</string>
+			<key>many</key>
+			<string>%d ملفًا تشترك في بايتاتها مع اسم ثانٍ أو نسخة مستنسخة وحُسبت مرة واحدة</string>
+			<key>other</key>
+			<string>%d ملف يشترك في بايتاته مع اسم ثانٍ أو نسخة مستنسخة وحُسب مرة واحدة</string>
+		</dict>
+	</dict>
+	<key>map.dataless</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لا ملفات تحتفظ ببياناتها في iCloud</string>
+			<key>one</key>
+			<string>ملف واحد يحتفظ ببياناته في iCloud: لا يشغل شيئًا هنا وليس في أي جزء</string>
+			<key>two</key>
+			<string>ملفان يحتفظان ببياناتهما في iCloud: لا يشغلان شيئًا هنا وليسا في أي جزء</string>
+			<key>few</key>
+			<string>%d ملفات تحتفظ ببياناتها في iCloud: لا تشغل شيئًا هنا وليست في أي جزء</string>
+			<key>many</key>
+			<string>%d ملفًا تحتفظ ببياناتها في iCloud: لا تشغل شيئًا هنا وليست في أي جزء</string>
+			<key>other</key>
+			<string>%d ملف يحتفظ ببياناته في iCloud: لا يشغل شيئًا هنا وليس في أي جزء</string>
+		</dict>
+	</dict>
+	<key>map.kind.rest</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لا عناصر صغيرة</string>
+			<key>one</key>
+			<string>عنصر صغير واحد</string>
+			<key>two</key>
+			<string>عنصران صغيران</string>
+			<key>few</key>
+			<string>%d عناصر صغيرة</string>
+			<key>many</key>
+			<string>%d عنصرًا صغيرًا</string>
+			<key>other</key>
+			<string>%d عنصر صغير</string>
+		</dict>
+	</dict>
+	<key>map.kind.rest.detail</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لا عناصر صغيرة في هذا المستوى</string>
+			<key>one</key>
+			<string>جُمع عنصر صغير واحد في هذا المستوى في جزء واحد</string>
+			<key>two</key>
+			<string>جُمع عنصران صغيران في هذا المستوى في جزء واحد</string>
+			<key>few</key>
+			<string>جُمعت %d عناصر صغيرة في هذا المستوى في جزء واحد</string>
+			<key>many</key>
+			<string>جُمع %d عنصرًا صغيرًا في هذا المستوى في جزء واحد</string>
+			<key>other</key>
+			<string>جُمع %d عنصر صغير في هذا المستوى في جزء واحد</string>
+		</dict>
+	</dict>
+	<key>network.detail.connection_count</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لا اتصالات</string>
+			<key>one</key>
+			<string>اتصال واحد</string>
+			<key>two</key>
+			<string>اتصالان</string>
+			<key>few</key>
+			<string>%d اتصالات</string>
+			<key>many</key>
+			<string>%d اتصالًا</string>
+			<key>other</key>
+			<string>%d اتصال</string>
+		</dict>
+	</dict>
+	<key>docker.memory.containers</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@count@</string>
+		<key>count</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>d</string>
+			<key>zero</key>
+			<string>لا تعمل أي حاوية</string>
+			<key>one</key>
+			<string>حاوية واحدة تعمل</string>
+			<key>two</key>
+			<string>حاويتان تعملان</string>
+			<key>few</key>
+			<string>%d حاويات تعمل</string>
+			<key>many</key>
+			<string>%d حاوية تعمل</string>
+			<key>other</key>
+			<string>%d حاوية تعمل</string>
+		</dict>
+	</dict>
+</dict>
+</plist>
